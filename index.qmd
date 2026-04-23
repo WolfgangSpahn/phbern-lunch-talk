@@ -1,0 +1,170 @@
+---
+title: "Bildungsgerech-tigkeit mit KI"
+subtitle: |
+  Lunch Talk an der PH Bern
+  <br><br>
+  *Wolfgang Spahn*,*Marc Eyer*
+  <br><br>
+  23.4.2026
+  <br>
+  <br>
+  ![](images/phbern-cover.jpg){width="70%"}
+format: 
+  revealjs: 
+    config:
+      touch: false
+    controls: true
+    smaller: true
+    slide-number: true
+    chalkboard: 
+      buttons: false
+    preview-links: auto
+    logo: images/logo_phbern.png
+    css: [styles.css]  # Include your custom CSS file here
+    include-in-header: includes.html
+---
+
+## 2026 AI Reality
+
+:::: {.columns}
+::: {.column width="70%"}
+![](images/Zurück_in_die_Schule_2.png){width="100%"}
+[Source](https://www.prpeak.com/opinion/cartoon-homework-assignments-7489368)
+:::
+::: {.column width="30%" .text-0xs}
+![](images/CH-Eidgenossenschaft.png){width="60%"}
+
+*"In 2025, mehr als 2 von 5 Personen nutzen künstliche Intelligenz (KI), um Inhalte, Texte oder Bilder zu erstellen. Bei den 15- bis 24-Jährigen steigt diese Zahl auf 4 von 5."*
+
+[FSO: Dec 2025](https://www.bfs.admin.ch/news/en/2025-0246)
+
+![](images/CDT.png){width="30%"}
+
+"*The vast majority of [USA] teachers (85%), students(86%), and parents(70%) report that they have used
+AI, with personal uses more common than work or school uses.*"
+
+[CDT Report: 2025](https://cdt.org/insights/hand-in-hand-schools-embrace-of-ai-connected-to-increased-risks-to-students/)
+
+:::
+::::
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## KI im Unterricht!?
+
+> *«Ich finde, die **Schule sollte uns beibringen, wie man richtig mit Chat-GPT umgeht**. So, wie es jetzt läuft – heimlich an den Lehrern vorbei –, bringt es nichts. Ich habe so eine Lehrerin in Italienisch, die schreibt uns ganz offen: Ich habe hier mit Chat-GPT ein kleines Übungsblatt gemacht, löst das doch auf morgen. Und das lösen wir dann natürlich auch mit Chat-GPT. Das mit dem Faulwerden stimmt halt schon.»*
+
+> *«[Text] zusammenfassen braucht sehr viel Zeit – wenn man das nicht mehr tun muss, bleibt **mehr Zeit zum Auswendiglernen**. Darum ergibt das **Lernen mit KI in meiner Erfahrung die besseren Noten**. Für das Gehirn wäre es wohl schon besser, es selbst zu machen – weil man den Inhalt dann eher versteht. Es gibt aber schlicht keinen Anreiz dazu.»*
+
+- [NZZ Artikel](https://www.nzz.ch/zuerich/man-wird-fauler-so-tricksen-gymi-schueler-ihre-lehrpersonen-mit-ki-chatbots-aus-ein-gespraech-im-klassenzimmer-ld.1927532)
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## Kognitive Zeitenwende
+
+![ChatGPT Analyse](images/nzz_artikel_graph.png){width="90%"}
+
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## _ Diskussion {#Talk1}
+
+<br>
+
+Schüler*innen sehen die Einführung von KI in die Schule als kognitive Zeitenwende.
+
+  * Der Anfang vom *Faulwerden*.
+  * Der Beginn von *besseren Noten für weniger Arbeit*.
+  * Der Start ins *weniger Verstehen*.
+  * Ein 24/7 Zugang zu besseren *Erklärungen*.
+
+> Wie seht ihr das? Was hat sich durch KI im Unterricht verändert?
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## _
+
+![GPT = **G**eneral **P**arental **T**utoring](images/mit_gpt_zur_höheren_bildung.png){fig-align="center"}
+
+
+<!-- **G**eneral **P**arental **T**utoring (GPT) erhöht die Chancen für den Zugang zur Universität signifikant. -->
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## Soziale Disparitäten
+
+> Von den Personen, deren Eltern einen Hochschulabschluss haben, treten **55% an eine Hochschule** über. Bei Personen, deren Eltern keine nachobligatorische Ausbildung abgeschlossen haben, sind es **lediglich 17%**. 
+
+![](images/eintrittsquote_in_tertiäre_ausbildung.png){width="80%"}
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## _ Diskussion {#Talk2}
+
+<br>
+
+ChatGPT, ein GPT für alle? 
+
+  * KI erklärt den Stoff, auch wenn die Eltern es nicht können.
+  * KI gibt Struktur und Übersicht.
+  * KI bereitet punktgenau auf die Prüfungen vor.
+  * KI hilft Lehrpersonen, Schüler*innen individueller zu fördern.
+
+> Ist das ein Weg, zu mehr Chancengleichheit im Bildungssystem? Können Lehrpersonen mit KI unterprivilegierte Schüler*innen effektiver unterstützen? 
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## KI bewusste Pädagogik 1/2
+
+:::: {.columns}
+::: {.column width="70%"}
+**Es braucht Methodik um mit KI echte Kompetenz aufzubauen:**
+
+  * **nutze KI-Kapazität** für <span class="green">**individuelle Förderung**.</span>
+  * verlange dosierte **Anstrengung** durch direkten <span class="green">**Start an der Kompetenzgrenze**.</span>
+  * fordere **echte Schöpfungstiefe** durch <span class="green">**komplexere Aufgabenstellungen**.</span>
+  * motiviere durch lebensnahes, <span class="green">**exploratives Lernen**</span> von komplexen Zusammenhängen.
+
+:::
+::: {.column width="30%"}
+![DALL·E 3: Education as Exploration](images/explorer_education1.png){width="100%"}
+:::
+::::
+
+Es braucht eine enge Lernbegleitung durch Lehrpersonen und pädagogische KI Ansätze. **=> epistemische KI Tutoren**
+
+## KI bewusste Pädagogik 2/2
+
+Oder, mit anderen Worten **wir sitzen im KI-Bus am Steuer, nicht ChatGPT.**
+
+<div style="text-align: center;">
+  <img src="images/ComicBernPostbus.png" alt="Wir sitzen am Steuer nicht ChatGPT" style="display: inline-block; max-width: 70%; margin: 0 auto;" />
+
+</div>
+
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## Auf Augenhöhe mit KI {#zeichnen-übung}
+
+:::: {.columns}
+::: {.column width="50%}
+
+Wir wollen ein Bild zeichnen, mit [ChatGPT](https://chatgpt.com/).
+
+**Arbeitsauftrag:** Interagiere im Dialog mit ChatGPT, so dass ihr möglichst nahe an das gesuchte Bild kommt. **Bild nicht hochladen!**
+
+![1](images/ChatGPT__a_boy_in_Bern_1.png){width="88%"}
+
+:::
+
+::: {.column width="50%}
+
+![2](images/ChatGPT__a_boy_in_Bern_2.png){width="65%"}
+:::
+::::
+
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## _ Diskussion {#Talk3}
+
+<br>
+
+Schaffen wir das?
+
+  * Wir nutzen die Chancen von KI.
+  * Wir lehren den Schülern den "KI-Bus" zu fahren.
+
+> Wie wird der Bildungsreport 2035 aussehen? Was könnte das für die Rolle der Lehrpersonen bedeuten?

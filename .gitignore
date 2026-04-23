@@ -1,0 +1,62 @@
+# Quarto output
+/.quarto/
+_site/
+_book/
+_freeze/
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.blg
+*.bbl
+*.bcf
+*.run.xml
+*.xdv
+
+# R/RStudio files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Firefox profile (browser testing artifacts)
+firefox.profile/
+
+# Build artifacts
+/final/
+/current/site_libs/
+index.tex
+
+# Node modules (if using any JS dependencies)
+node_modules/
+
+**/*.quarto_ipynb

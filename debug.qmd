@@ -1,0 +1,164 @@
+
+
+
+
+
+
+
+
+<!-- :::{.note}
+- Piaget: Lernen ist ein aktiver Prozess der Wissenskonstruktion und nicht nur das passive Aufnehmen von Informationen.
+::: -->
+
+
+<!-- =============================================================================================================== -->
+<!-- =============================================================================================================== -->
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## Scaffolding Requirements
+
+The different teaching behaviors place very different scaffolding requirements on AI.
+<br/>
+
+<div class="compact-table">
+
+|                  |         |                                                  |
+| ---------------- | :-----: | ------------------------------------------------ |
+| **Assessing**    | ![](images/pr%C3%BCfend_icon.png){height="30px"}   | No scaffolding                                 |
+| **Solving**      | ![](images/l%C3%B6send_icon.png){height="30px"}    | No scaffolding                                 |
+| **Explaining**   | ![](images/erkl%C3%A4rend_icon.png){height="30px"} | Scaffolding for understanding                  |
+| **Socratic**     | ![](images/sokratisch_icon.png){height="30px"}     | Scaffolding for problem solving                |
+| **Epistemic**    | ![](images/epistemisch_icon.png){height="30px"}    | Scaffolding for finding one’s way              |
+
+</div>
+
+This is associated with very different requirements for AI in terms of **role definition, monitoring, and quality assurance**.
+
+<br/>
+
+:::{.small}
+Jin Wang & Wenxiang Fan — *The effect of ChatGPT on students’ learning performance, learning perception, and higher-order thinking: insights from a meta-analysis*
+:::
+
+
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## AIDu - EU AI Act
+
+
+
+:::: {.columns}
+::: {.column width="60%" .text-2xs}
+
+### comply to EU AI Act - High-Risk AI
+
+recital (56) -- ***AI systems used in education*** *or vocational training, in particular*
+
+  - *for determining access or admission, *
+  - *for assigning persons to educational and vocational training institutions or programmes at all levels,* 
+  - *for evaluating learning outcomes of persons,* 
+  - *for assessing the appropriate level of education* 
+  - *for an individual and materially influencing the level of education and training that individuals will receive or will be able to access or* 
+  - *for monitoring and detecting prohibited behaviour of students during tests*
+
+*should be classified as* **high-risk AI systems**.
+
+:::
+::: {.column width="40%"}
+![](images/understanding-the-eu-ai-act-6.png){width="100%" }
+:::
+::::
+
+:::{.text-4xs}
+- https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- https://www.isaca.org/-/media/files/isacadp/project/isaca/resources/white-papers/understanding-the-eu-ai-act_1024.pdf
+:::
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## AIDu - Risk Mitigation
+
+
+**Risk Controls**
+
+- Real-time pedagogical role monitoring
+- Detection of epistemic violations and solution leakage
+- Mathematical output validation
+- Contextual grounding via simulation coupling
+- Full interaction logging for auditability
+
+**Human Oversight**
+
+Teachers retain supervisory authority over system deployment, task configuration, and intervention in active sessions.
+
+**Data Governance**
+
+Interaction data are stored within controlled infrastructure.
+
+
+
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## Pilot Study 1/2
+
+::::{.columns}
+::: {.column width="50%" .text-sm}
+
+- **10 classes, Gymnasium Grades 1–2 (Computer Science)**
+- AI-based tutor: **AIDu** guides students through a learning task "How to get my printer working?" in an interactive learning environment.
+- Tutor is prompted to provide **epistemic support** (hints, feedback, and structural guidance) while leaving the solution path open.
+- Polling of students and teachers after the session to evaluate the quality of interaction and learning experience.
+- Pre, post, and follow-up tests to assess learning outcomes and retention.
+
+:::
+
+::: {.column width="50%"}
+
+![*Kantonsschule Heerbrugg (CH - St. Gallen)*](images/Kantonsschule_Heerbrugg_Südseite.jpg){width=100%}
+
+:::
+::::
+
+:::{.text-4xs}
+R. Langenegger. “Lernen durch KI: Eine Pilotstudie zum Einsatz eines ITS der PHBern im Informatikunterricht auf gymnasialer Stufe”. Abschlussarbeit, GymInformatik. MA thesis. PH-Bern, 2025
+:::
+
+<!-- --------------------------------------------------- slide ----------------------------------------------------- -->
+## Pilot Study 2/2
+
+::::{.columns}
+::: {.column width="50%" .text-3xs}
+
+### Statistics
+
+::: {.text-3xs}
+| Comparison                   | Pretest M (SD) | Posttest M (SD) | t(df)      | p      | d    |
+| ---------------------------- | -------------- | --------------- | ---------- | ------ | ---- |
+| Overall (n = 84)             | 4.99 (5.72)    | 11.80 (5.93)    | −8.24 (83) | < .001 | 0.90 |
+:::
+
+**Knowledge increased significantly from pretest to posttest** with a large effect. While gender difference present at pretest was no longer significant at posttest.
+
+
+
+### Interaction quality
+
+Here we see a significant variability in the quality of interaction across dialogues => Symbolic supervision and monitoring is crucial in field systems.
+
+- a **wide range of interaction quality**, 
+- with **some dialogues showing consistent epistemic support**, 
+- while others show **significant deviations** from the intended tutoring behavior, like acting as an ITC support.
+
+:::
+
+::: {.column width="50%"}
+
+![For a detailed analysis of the quality of interaction the dialogues were rated by their  contribution to problem solving  (very helpful → destructive).](images/interaction_quality_cut_cut.png){width=100%}
+
+:::
+::::
+
+:::{.text-4xs}
+J. Buchner, W. Spahn, and M. Eyer. “AIDu: Epistemisches KI Tutoring für ein selbstgesteuertes Lernen”. In: SGFB Jahreskonferenz. University of Zurich, Switzerland, 2026.
+:::
+
+

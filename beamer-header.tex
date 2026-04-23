@@ -1,0 +1,86 @@
+% Custom beamer styling based on styles.css
+\usepackage{tikz}
+\usepackage{xcolor}
+
+% Define colors from styles.css
+\definecolor{phbernred}{RGB}{163,0,47}
+\definecolor{lightgray}{RGB}{245,245,245}
+
+% Remove navigation symbols
+\setbeamertemplate{navigation symbols}{}
+
+% Custom footline with frame number
+\setbeamertemplate{footline}{
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1ex,left]{author in head/foot}%
+      \hspace*{2ex}Dr. Wolfgang Spahn
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1ex,right]{date in head/foot}%
+      \insertframenumber{} / \inserttotalframenumber\hspace*{2ex}
+    \end{beamercolorbox}}%
+  \vskip0pt%
+}
+
+% Frame title styling
+\setbeamercolor{frametitle}{fg=phbernred,bg=white}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries,family=\ttfamily}
+
+% Title page styling
+\setbeamercolor{title}{fg=phbernred}
+\setbeamerfont{title}{size=\LARGE,series=\bfseries,family=\ttfamily}
+\setbeamercolor{subtitle}{fg=black}
+\setbeamercolor{author}{fg=black}
+\setbeamercolor{date}{fg=black}
+
+% Custom title page with logo
+\setbeamertemplate{title page}{
+  \vbox{}
+  \vfill
+  \begingroup
+    \centering
+    \begin{beamercolorbox}[sep=8pt,center]{title}
+      \usebeamerfont{title}\inserttitle\par%
+      \ifx\insertsubtitle\@empty%
+      \else%
+        \vskip0.25em%
+        {\usebeamerfont{subtitle}\usebeamercolor[fg]{subtitle}\insertsubtitle\par}%
+      \fi%     
+    \end{beamercolorbox}%
+    \vskip1em\par
+    \begin{beamercolorbox}[sep=8pt,center]{author}
+      \usebeamerfont{author}\insertauthor
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[sep=8pt,center]{date}
+      \usebeamerfont{date}\insertdate
+    \end{beamercolorbox}
+    \vskip1em
+    \begin{beamercolorbox}[sep=8pt,center]{titlegraphic}
+      \includegraphics[width=0.07\textwidth]{images/phbern-cover.jpg}
+    \end{beamercolorbox}
+  \endgroup
+  \vfill
+}
+
+% Structure color (for bullets, etc)
+\setbeamercolor{structure}{fg=phbernred}
+
+% Item styling - use circles instead of triangles
+\setbeamercolor{item}{fg=phbernred}
+\setbeamercolor{subitem}{fg=phbernred}
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{itemize subitem}[circle]
+\setbeamertemplate{itemize subsubitem}[circle]
+
+% Block styling
+\setbeamercolor{block title}{fg=white,bg=phbernred}
+\setbeamercolor{block body}{fg=black,bg=lightgray}
+
+% Font sizes for text
+\newcommand{\textxs}[1]{{\fontsize{6pt}{7pt}\selectfont #1}}
+\newcommand{\textsm}[1]{{\fontsize{8pt}{9.6pt}\selectfont #1}}
+\newcommand{\textlg}[1]{{\fontsize{14pt}{16.8pt}\selectfont #1}}
+
+% Table styling
+\setlength{\arrayrulewidth}{0.5pt}
+\renewcommand{\arraystretch}{1.2}
